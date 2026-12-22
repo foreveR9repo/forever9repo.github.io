@@ -1,17 +1,17 @@
 Origin: foreveR9 repo
 Label: foreveR9 repo
 Suite: stable
-Version: 2026.12.22.207
+Version: 2026.12.22.208
 Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: foreveR9 repo
-Date: Tue, 22 Dec 2026 04:36:44 +0000
+Date: Tue, 22 Dec 2026 12:14:36 +0000
 MD5Sum:
  99f4bcce453bfcf0ad86abd7631038ed 3524 Packages
- 987223e6104b3419e80e91d82ff348f2 1374 Packages.gz
+ 56ca9d066b99d4d182ef4ac8b14d828c 1374 Packages.gz
  f28fce43c22a4a7f20c7707db376b1ce 1529 Packages.bz2
 SHA256:
  b0ae9e653792adde0056376a3cea6c2c1bc9aedc6c1f2bbeb05e508002666fd9 3524 Packages
- 6e019d32320e0e1e369459a4843485a9b0c37330c144371c4bd83b67aacb6716 1374 Packages.gz
+ 551a224edde62aeae86bc39f3eacfc31eba35b6f9d00e6b14aea4c1edce90ab3 1374 Packages.gz
  5ffd3a162d45b42a35594b16b2c0528bc947c6e683b03a85354441f414534a1b 1529 Packages.bz2
